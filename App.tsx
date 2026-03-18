@@ -75,7 +75,7 @@ const App = () => {
         exiting={FadeOut}               // จางออกเมื่อหายไป
         className="flex-1 justify-center items-center bg-white">
         <Image
-          source={require('./src/asset/RCL-logo.png')}
+          source={require('./src/assets/RCL-logo.png')}
           className="w-40 h-40"
           resizeMode="contain"
         />
