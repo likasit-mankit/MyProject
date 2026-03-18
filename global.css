@@ -1,0 +1,7 @@
+@import 'tailwindcss';
+@import 'uniwind';
+
+@import 'heroui-native/styles';
+
+/* ระบุ Path ให้ถูกต้องชี้ไปยัง lib ของ heroui-native ใน node_modules */  
+@source './node_modules/heroui-native/lib';
